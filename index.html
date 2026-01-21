@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>履歷表單預覽</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="form-panel">
+      <header>
+        <p class="eyebrow">快速建立你的履歷</p>
+        <h1>履歷資料輸入</h1>
+        <p class="subtext">輸入資料後，右側預覽將呈現專業履歷排版。</p>
+      </header>
+      <form class="resume-form">
+        <label>
+          全名
+          <input type="text" name="fullName" placeholder="例如：林柏廷" />
+        </label>
+        <label>
+          專業職稱
+          <input type="text" name="title" placeholder="例如：前端工程師" />
+        </label>
+        <label>
+          電子郵件
+          <input type="email" name="email" placeholder="name@example.com" />
+        </label>
+        <label>
+          個人簡介
+          <textarea name="summary" rows="4" placeholder="請描述你的專業背景與亮點"></textarea>
+        </label>
+        <label>
+          技術棧（以逗號分隔）
+          <input type="text" name="skills" placeholder="React, TypeScript, Node.js" />
+        </label>
+        <label>
+          工作經歷
+          <textarea name="experience" rows="5" placeholder="公司名稱／職稱／主要成果"></textarea>
+        </label>
+        <button type="submit">儲存履歷</button>
+      </form>
+    </section>
+
+    <section class="preview-panel">
+      <div class="resume-card">
+        <header class="resume-header">
+          <div>
+            <h2>林柏廷</h2>
+            <p class="role">資深前端工程師</p>
+          </div>
+          <div class="contact">name@example.com</div>
+        </header>
+
+        <section class="resume-section">
+          <h3>個人簡介</h3>
+          <p>
+            具備 7 年以上 Web 開發經驗，擅長打造高效能、易維護的前端架構。
+            專注於 UI/UX 細節與跨部門協作，協助團隊打造可擴展的產品。
+          </p>
+        </section>
+
+        <section class="resume-section">
+          <h3>技術棧</h3>
+          <ul class="pill-list">
+            <li>React</li>
+            <li>TypeScript</li>
+            <li>Next.js</li>
+            <li>Node.js</li>
+            <li>GraphQL</li>
+          </ul>
+        </section>
+
+        <section class="resume-section">
+          <h3>工作經歷</h3>
+          <div class="experience">
+            <h4>星河科技｜前端技術主管</h4>
+            <span>2021 - 現在</span>
+            <ul>
+              <li>帶領 6 人前端團隊，建立可重複使用的元件庫。</li>
+              <li>優化核心流程效能，將載入時間降低 40%。</li>
+            </ul>
+          </div>
+          <div class="experience">
+            <h4>雲端數位｜資深前端工程師</h4>
+            <span>2018 - 2021</span>
+            <ul>
+              <li>與設計團隊合作完成多項產品介面重構。</li>
+              <li>建立前端自動化測試流程，提升交付品質。</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
